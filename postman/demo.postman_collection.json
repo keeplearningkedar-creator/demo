@@ -1,0 +1,51 @@
+{
+  "info": {
+    "_postman_id": "e4fe2f55-7e0b-4d9f-b2a4-cc0a5b8e36e2",
+    "name": "Demo API",
+    "description": "Postman collection for the demo Spring Boot API endpoints.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8081",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Hello",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/hello",
+          "host": ["{{baseUrl}}"],
+          "path": ["hello"]
+        },
+        "description": "Returns a Hello World response."
+      },
+      "response": []
+    },
+    {
+      "name": "Create 10 Customers",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/customers/create-data",
+          "host": ["{{baseUrl}}"],
+          "path": ["customers", "create-data"]
+        },
+        "description": "Creates and persists ten sample customer records."
+      },
+      "response": []
+    }
+  ]
+}
